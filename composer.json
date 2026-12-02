@@ -52,7 +52,7 @@
         "symfony/ux-icons": "^2.30.0",
         "symfony/ux-live-component": "^2.30.0",
         "symfony/ux-twig-component": "^2.30.0",
-        "symfony/validator": "7.3.*",
+        "symfony/validator": "7.4.*",
         "symfony/web-link": "7.3.*",
         "symfony/yaml": "7.3.*",
         "symfonycasts/tailwind-bundle": "^0.11.1",
